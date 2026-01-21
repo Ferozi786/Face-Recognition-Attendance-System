@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FaceDetection/FaceDetection.vcxproj" Id="dcd2848b-4e9c-43db-891e-7178b9d9b338" />
+</Solution>
